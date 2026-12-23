@@ -1,16 +1,29 @@
-## Hi there 👋
+# Good morning, I'm RichardReeves1985 🐛
 
-<!--
-**RichardReeves1985/RichardReeves1985** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA engineer · Playing with embedded hardware
 
-Here are some ideas to get you started:
+I'm a QA engineer. Turning coffee into commits. Writing from Turin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm up to
+
+- 📚 Learning SQL and Elixir
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring self-hosting
+
+## Languages
+
+- Native Lithuanian, learning Italian
+
+## Away from the keyboard
+
+- Into cats and home labs
+- Always up for a good book recommendation
+
+## Daily drivers
+
+- Lua
+- R
+- C
+- Haskell
+- Go
+- OCaml
